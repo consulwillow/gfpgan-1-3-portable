@@ -1,0 +1,7 @@
+{
+  "package": "gfpgan-1-3-portable",
+  "target": "GFPGAN 1.3",
+  "version": "v1.6.7",
+  "arch": "x86_64",
+  "salt": "dd517c"
+}
